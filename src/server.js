@@ -13,7 +13,7 @@ dotenv.config()
 
 const app = express();
 app.use(cors({
-    origin: process.env.FRONTEND_URL,
+    origin: [process.env.FRONTEND_URL_LOCAL, process.env.FRONTEND_URL],
     credentials: true
 }))
 const port = process.env.PORT || 3001
